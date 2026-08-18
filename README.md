@@ -145,7 +145,7 @@ The library is made to be as light as possible.
    ![ExampleFill](document/ExampleFill.PNG)
 
 2. Client_id and Client_Secret (if you need it) must not be disclosed.
-3. App Redirect Url: In this field we must put the url to which it will be redirected after the user authorizes the use of his account in our application (can be localhost for test purpose)
+3. App Redirect Url: In this field you must put the full URL to which the user will be redirected after authorizing the use of his account in our application (for example `http://localhost:3000/callback`; do not use only `localhost` for test purpose)
 
 <!-- USAGE EXAMPLES -->
 
